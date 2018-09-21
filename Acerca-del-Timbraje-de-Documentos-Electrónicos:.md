@@ -1,0 +1,1 @@
+En el txt se deben enviar las variables que componen el timbraje de folios autorizado por el SII Chile.
