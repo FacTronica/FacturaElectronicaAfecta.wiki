@@ -1,9 +1,26 @@
-**Como es el proceso de timbraje de documentos electrónicos en SII Chile ?**
-<br>El timbraje de documentos electrónicos se realiza directamente en el sitio del sii, en donde se debe autenticar con certificado digital. El timbraje es un archivo xml que contiene la información del timbraje realizado, como por ejemplo, fecha de autorización, folio desde, folios hasta, etc...
+**Como se solicita el timbraje de documentos electrónicos en SII Chile ?**
+<br>El timbraje de documentos electrónicos se realiza directamente en el sitio del sii, en donde al momento de solicitar el timbraje, el sii entrega un archivo xml que contiene la información con el rango de folios autorizados.
 
 **Como es el archivo de timbraje que entrega el SII ?**
-<br>El sii entrega un archivo xml con la información del timbraje, en el siguiente link se puede ver un archivo de ejemplo del formato.
-http://xxxx
+<br>En el siguiente link se puede ver un archivo de ejemplo del formato.
+<br>https://github.com/FacTronica/FacturaElectronicaAfecta/blob/master/FoliosSII_ejemplo.xml
 
-**Como se aplica el timbraje de documentos electrónicos con el SDK Factronica ?**
-<br>En el txt se deben enviar las variables que componen el timbraje de folios autorizado por el SII Chile.
+**Como se integra el timbraje al sistema de gestión o erp ?**
+<br>En el sistema de gestión o erp, se recomienda crear una base de datos para almacenar la información de los timbrajes. Se debe crear una tabla con los campos necesarios para almacenar cada dato del timbraje. 
+
+**Como se Integra el timbraje de documentos electrónicos con el SDK Factronica ?**
+<br>En el txt se deben enviar las variables que componen el timbraje de folios autorizado por el SII Chile. Los datos del timbraje deben corresponder al folio asignado a la factura, además se deben enviar en el txt los datos del timbraje que corresponda al folio emitido.
+
+**Como debe quedar en el txt la sección de timbraje ?**
+$CAF["RE"]="11111111-1";# RUT EMISOR
+$CAF["RS"]="PEREZ PRUEBAS SPA"; # RAZON SOCIAL EMISOR
+$CAF["TD"]="33"; # TIPO DE DOCUMENTO
+$CAF["RNG_D"]="7184"; # FOLIO DESDE
+$CAF["RNG_H"]="7282";# FOLIO HASTA
+$CAF["FA"]="2017-06-22";# FECHA AUTORIZACION TIMBRAJE
+$CAF["RSAPK_M"]="NNNNNNN"; # MODULO LLAVE PRIVADA TIMBRAJE
+$CAF["RSAPK_E"]="Aw=="; # MODULO EXPONENTE TIMBRAJE
+$CAF["RSAPK_IDK"]="300"; # INDICE DEL TIMBRAJE
+$CAF["FRMA"]="NNNNNNN"; # FIRMA DEL TIMBRAJE
+$CAF["RSASK"]="NNNNNN"; # LLAVE PRIVADA DEL TIMBRAJE
+$CAF["RSAPUBK"]="NNNNNNNNN"; # LLAVE PUBLICA DEL TIMBRAJE
