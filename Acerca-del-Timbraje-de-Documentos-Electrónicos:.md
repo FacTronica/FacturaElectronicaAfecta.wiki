@@ -3,7 +3,7 @@
 
 **Como es el archivo de timbraje que entrega el SII ?**
 <br>El sii entrega un archivo xml con la información del timbraje en el siguiente formato.<?xml version="1.0"?>
-`<AUTORIZACION>
+<pre><AUTORIZACION>
 <CAF version="1.0">
 <DA>
 <RE>11111111-1</RE>
@@ -27,7 +27,7 @@ MFowDQYJKoZIhvcNAASIJDIASOJDIOKwB0n9W85TWNZa7QcNOyVTPS/kPnYem
 JhenyVxASDOIASAOSIJDIAOSJDRpW/juF7r4E1xElZrkAOljMX0CAQM=
 -----END PUBLIC KEY-----
 </RSAPUBK>
-</AUTORIZACION>`
+</AUTORIZACION></pre>
 
 
 **Como se aplica el timbraje de documentos electrónicos con el SDK Factronica ?**
